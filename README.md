@@ -1,17 +1,3 @@
-# catalog_app
+# Lab 02 - Responsive Catalog UI
 
-A new Flutter project.
-
-## Getting Started
-
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+This app uses LayoutBuilder inside CatalogPage to switch layouts at 600 and 840 logical pixels based on Material 3 window size breakpoints. Under 600px, it uses a ListView.builder with ProductTile so each item's thumbnail, name, and price have enough room in a narrow view. From 600px to 839px it switches to a 2-column GridView.builder with ProductCard, and at 840px or wider it uses 3 columns so cards do not stretch too wide on larger screens.
